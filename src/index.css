@@ -1,26 +1,46 @@
 :root {
   --font-family: 'Inter', system-ui, -apple-system, sans-serif;
-  
-  /* Palette */
+
+  /* Light Mode Palette (Default) */
   --color-primary: #0052cc;
   --color-primary-hover: #0065ff;
   --color-bg-body: #ffffff;
+  --color-bg-header: #ffffff;
   --color-bg-board: #f4f5f7;
   --color-bg-column: #f4f5f7;
   --color-bg-card: #ffffff;
   --color-text-main: #172b4d;
   --color-text-secondary: #5e6c84;
   --color-border: #dfe1e6;
-  
+  --color-shadow: rgba(9, 30, 66, 0.25);
+
   /* Spacing */
   --spacing-xs: 4px;
   --spacing-sm: 8px;
   --spacing-md: 16px;
   --spacing-lg: 24px;
-  
+
   /* Shadows */
-  --shadow-card: 0 1px 2px 0 rgba(9, 30, 66, 0.25);
-  --shadow-card-hover: 0 4px 8px -2px rgba(9, 30, 66, 0.25), 0 0 1px rgba(9, 30, 66, 0.31);
+  --shadow-card: 0 1px 2px 0 var(--color-shadow);
+  --shadow-card-hover: 0 4px 8px -2px var(--color-shadow), 0 0 1px rgba(9, 30, 66, 0.31);
+}
+
+[data-theme='dark'] {
+  /* Dark Mode Palette */
+  --color-primary: #4c9aff;
+  --color-primary-hover: #2684ff;
+  --color-bg-body: #1d2125;
+  --color-bg-header: #1d2125;
+  --color-bg-board: #1d2125;
+  /* Use same as body or slightly lighter? Jira uses dark blues/grays */
+  --color-bg-column: #161a1d;
+  /* Slightly darker than board OR lighter? usually column is distinct. Let's try 161a1d */
+  --color-bg-card: #22272b;
+  --color-text-main: #b6c2cf;
+  --color-text-secondary: #9fadbc;
+  --color-border: #a1bdd914;
+  /* transparent whiteish */
+  --color-shadow: rgba(0, 0, 0, 0.5);
 }
 
 * {
@@ -33,11 +53,18 @@ body {
   background-color: var(--color-bg-body);
   color: var(--color-text-main);
   -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   margin: 0;
   font-weight: 600;
+  color: var(--color-text-main);
 }
 
 button {
@@ -45,6 +72,7 @@ button {
   border: none;
   background: none;
   font-family: inherit;
+  color: inherit;
 }
 
 .app-container {
