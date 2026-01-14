@@ -1,0 +1,9 @@
+.board-container {
+    display: flex;
+    padding: var(--spacing-lg);
+    align-items: flex-start;
+    height: calc(100vh - 64px);
+    /* Subtract header height roughly */
+    overflow-x: auto;
+    background-color: var(--color-bg-board);
+}

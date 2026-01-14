@@ -1,0 +1,44 @@
+.ticket {
+    background-color: var(--color-bg-card);
+    border-radius: 4px;
+    /* somewhat rounded */
+    padding: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+    box-shadow: var(--shadow-card);
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+    user-select: none;
+    border: 1px solid transparent;
+    /* Prepare for hover border if needed */
+}
+
+.ticket:hover {
+    background-color: #ebecf0;
+}
+
+.ticket.is-dragging {
+    background-color: #e3fcef;
+    /* Greenish tint when dragging, nice touch */
+    box-shadow: var(--shadow-card-hover);
+    transform: rotate(3deg);
+    /* Fun tilt */
+}
+
+.ticket-content {
+    margin-bottom: var(--spacing-xs);
+    font-size: 14px;
+    line-height: 1.4;
+    color: var(--color-text-main);
+}
+
+.ticket-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ticket-id {
+    font-size: 11px;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    font-weight: 700;
+}

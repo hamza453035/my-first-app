@@ -1,0 +1,54 @@
+:root {
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Palette */
+  --color-primary: #0052cc;
+  --color-primary-hover: #0065ff;
+  --color-bg-body: #ffffff;
+  --color-bg-board: #f4f5f7;
+  --color-bg-column: #f4f5f7;
+  --color-bg-card: #ffffff;
+  --color-text-main: #172b4d;
+  --color-text-secondary: #5e6c84;
+  --color-border: #dfe1e6;
+  
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  
+  /* Shadows */
+  --shadow-card: 0 1px 2px 0 rgba(9, 30, 66, 0.25);
+  --shadow-card-hover: 0 4px 8px -2px rgba(9, 30, 66, 0.25), 0 0 1px rgba(9, 30, 66, 0.31);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--color-bg-body);
+  color: var(--color-text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 600;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
